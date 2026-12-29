@@ -1,0 +1,6 @@
+{
+  "title": "chore(editor): build PR #44 (transforms ATL + tests en verde)",
+  "head": "feat/editor-build-p3",
+  "base": "main",
+  "body": "Actualiza el editor en vivo (/editor/) con el build de editor20212 PR #44 (tanda P3): transform ATL personalizados para sprites y suite de tests en verde."
+}
