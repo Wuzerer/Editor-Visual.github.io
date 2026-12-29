@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.c7f3bc7b.css",
-    "main.js": "./static/js/main.b9add0db.js",
+    "main.js": "./static/js/main.bff4b9fc.js",
     "static/media/blossom.png": "./static/media/blossom.1024c6f43cad7639ba52.png",
     "static/media/medallion.jpg": "./static/media/medallion.e6b93206f9a112063982.jpg",
     "static/media/feather.png": "./static/media/feather.ae3ff5ecf40e309f950a.png",
@@ -15,10 +15,10 @@
     "static/media/wood.jpg": "./static/media/wood.bc8cf3739b12adde86da.jpg",
     "index.html": "./index.html",
     "main.c7f3bc7b.css.map": "./static/css/main.c7f3bc7b.css.map",
-    "main.b9add0db.js.map": "./static/js/main.b9add0db.js.map"
+    "main.bff4b9fc.js.map": "./static/js/main.bff4b9fc.js.map"
   },
   "entrypoints": [
     "static/css/main.c7f3bc7b.css",
-    "static/js/main.b9add0db.js"
+    "static/js/main.bff4b9fc.js"
   ]
 }
