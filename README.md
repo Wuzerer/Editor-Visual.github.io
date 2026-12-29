@@ -9,7 +9,8 @@ Sitio estático de una sola página para **RynEditor 1.0.3**, el editor visual d
 - **15 tipos de elemento**: todos los tipos que trae la versión 1.0.3.
 - **Capturas reales**: cinco capturas de la app tomadas sobre el build de RynEditor 1.0.3 con un proyecto de ejemplo. Se amplían en un visor con teclado (flechas y `Esc`).
 - **En desarrollo**: colaboración en tiempo real y funciones de IA, declaradas como no disponibles y sin fechas prometidas.
-- **Descarga**: enlace único a itch.io y enlace a la comunidad de Discord.
+- **Editor en vivo**: el botón principal abre el editor real en `editor/` (build de RynEditor 1.0.3 servido desde este mismo sitio, sin instalar nada).
+- **Descarga**: enlace a itch.io y enlace a la comunidad de Discord.
 
 Todo el contenido es el estado real del producto: no hay versiones, tamaños, fechas ni características inventadas.
 
@@ -24,6 +25,7 @@ No hay enlaces al repositorio de GitHub del editor (es privado) ni a releases p�
 
 ```
 index.html              Página completa
+editor/                 Build de RynEditor 1.0.3 (el editor funcionando en el navegador)
 styles.css              Tokens y estilos (dirección en DISENO.md)
 script.js               Menú móvil y visor de la galería
 DISENO.md               Dirección artística y tokens
