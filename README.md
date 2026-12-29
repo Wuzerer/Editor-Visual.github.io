@@ -1,174 +1,65 @@
-# Página de Descarga - Ren'Py Visual Editor
+# Landing pública de RynEditor
 
-Esta es una página web moderna y atractiva para promocionar y distribuir tu editor visual de Ren'Py. El diseño está inspirado en el estilo de Habbo.es con efectos futuristas y una interfaz profesional.
+Sitio estático de una sola página para **RynEditor 1.0.3**, el editor visual de novelas visuales para Ren'Py. No tiene build ni dependencias: es HTML, CSS y JavaScript planos, listos para GitHub Pages.
 
-## Características de la Página
+## Qué muestra
 
-### 🎨 Diseño Visual
-- **Estilo Habbo.es**: Colores vibrantes, efectos de neón y diseño futurista
-- **Animaciones**: Efectos de estrellas animadas, parallax y transiciones suaves
-- **Responsive**: Se adapta perfectamente a dispositivos móviles y tablets
-- **Efectos interactivos**: Hover effects, animaciones de scroll y feedback visual
+- **Héroe**: qué hace RynEditor, con una captura real del editor y un fragmento del `script.rpy` que exporta.
+- **Qué hace**: funciones reales del editor (script visual, línea de tiempo, mapa de decisiones, variables y flags, personajes, vista previa, plantillas y guías, gestión de archivos) y lo que produce al exportar (`script.rpy`, proyecto completo de Ren'Py y respaldo `.ryn`).
+- **15 tipos de elemento**: todos los tipos que trae la versión 1.0.3.
+- **Capturas reales**: cinco capturas de la app tomadas sobre el build de RynEditor 1.0.3 con un proyecto de ejemplo. Se amplían en un visor con teclado (flechas y `Esc`).
+- **En desarrollo**: colaboración en tiempo real y funciones de IA, declaradas como no disponibles y sin fechas prometidas.
+- **Descarga**: enlace único a itch.io y enlace a la comunidad de Discord.
 
-### 📱 Secciones Principales
+Todo el contenido es el estado real del producto: no hay versiones, tamaños, fechas ni características inventadas.
 
-1. **Hero Section**: Presentación principal con título llamativo y preview del editor
-2. **Características**: Grid de 6 características principales del editor
-3. **Galería**: Capturas de pantalla del editor con modal interactivo
-4. **Descargas**: Dos opciones de descarga (Integrable y Standalone)
-5. **Roadmap**: Timeline de futuras características
-6. **Soporte**: Enlaces a Discord, GitHub y documentación
+## Enlaces reales
 
-### 🚀 Funcionalidades JavaScript
+- Descarga: https://bitterstudio.itch.io/ryneditor
+- Comunidad: https://discord.gg/en3BEv2H
 
-- **Navegación suave**: Scroll automático a secciones
-- **Animaciones de aparición**: Elementos aparecen al hacer scroll
-- **Efectos de hover**: Interactividad en tarjetas y botones
-- **Galería interactiva**: Modal para ver imágenes en tamaño completo
-- **Mensajes de descarga**: Feedback visual al hacer clic en descargas
-- **Header dinámico**: Se oculta/muestra según el scroll
+No hay enlaces al repositorio de GitHub del editor (es privado) ni a releases públicas.
 
-## Estructura de Archivos
+## Estructura
 
 ```
-download_page/
-├── index.html          # Página principal
-├── styles.css          # Estilos CSS
-├── script.js           # Funcionalidades JavaScript
-└── README.md           # Este archivo
+index.html              Página completa
+styles.css              Tokens y estilos (dirección en DISENO.md)
+script.js               Menú móvil y visor de la galería
+DISENO.md               Dirección artística y tokens
+README.md               Este archivo
+assets/
+  favicon.ico           Icono de RynEditor
+  logo-mark.webp        Marca de la app (recorte del logo real)
+  ryn-chan.webp         Mascota de RynEditor, recortada en círculo
+  capturas/
+    editor-script.webp        Captura usada en el héroe
+    linea-de-tiempo.webp      Galería
+    bienvenida.webp           Galería
+    personajes.webp           Galería
+    vista-previa.webp         Galería
+    variables-y-flags.webp    Galería
 ```
 
-## Personalización
+Las capturas salen del build real de RynEditor 1.0.3 (`editor20212/build`) servido en local, con un proyecto de ejemplo cargado en el editor. El logo y Ryn-chan vienen de `editor20212/public/`.
 
-### Colores Principales
-Los colores se definen en variables CSS en `styles.css`:
+## Ver en local
 
-```css
-:root {
-    --primary-color: #00d4ff;    /* Azul neón principal */
-    --secondary-color: #ff6b35;  /* Naranja */
-    --accent-color: #ffd700;     /* Dorado */
-    --dark-bg: #0a0a0a;          /* Fondo oscuro */
-    --text-primary: #ffffff;     /* Texto principal */
-    --text-secondary: #b0b0b0;   /* Texto secundario */
-}
+```bash
+python3 -m http.server 8080
 ```
 
-### Modificar Contenido
+Abrir `http://localhost:8080/`.
 
-#### Información del Editor
-Edita el archivo `index.html` para cambiar:
-- Título y descripción del editor
-- Características listadas
-- Información de descargas
-- Roadmap y fechas
-- Enlaces de soporte
+## Verificación
 
-#### Imágenes y Assets
-- Reemplaza los iconos de Font Awesome con tus propias imágenes
-- Modifica el preview del editor en la sección hero
-- Añade capturas de pantalla reales del editor en la galería
-
-#### Configurar la Galería
-Para añadir tus propias imágenes a la galería:
-
-1. **Reemplaza los placeholders** en `script.js`:
-```javascript
-const imageUrls = [
-    'path/to/your/image1.jpg',
-    'path/to/your/image2.jpg',
-    'path/to/your/image3.jpg',
-    'path/to/your/image4.jpg',
-    'path/to/your/image5.jpg',
-    'path/to/your/image6.jpg'
-];
-```
-
-2. **Actualiza las descripciones** en `index.html` para que coincidan con tus capturas de pantalla
-
-3. **Opcional**: Añade más imágenes modificando el HTML y JavaScript correspondiente
-
-### Enlaces de Descarga
-Para hacer funcionales los botones de descarga:
-
-1. **Reemplaza los enlaces `#`** en los botones de descarga con URLs reales:
-```html
-<a href="URL_DE_TU_ARCHIVO.zip" class="btn btn-download">
-    <i class="fas fa-download"></i>
-    Descargar Integrable
-</a>
-```
-
-2. **O configura descargas directas** modificando el JavaScript en `script.js`
+- Pantalla real a 390×844 (celular) y 1920×1080 (escritorio) con el navegador: sin desborde horizontal, consola sin errores.
+- Menú de celular usable (abre, cierra con `Esc` y devuelve el foco).
+- Visor de capturas con teclado y foco devuelto al botón que lo abrió.
+- Foco visible, contraste de texto ≥ 4.5:1 y objetivos táctiles de 44 px o más.
+- `prefers-reduced-motion` desactiva animaciones y desplazamiento suave.
+- Sin fuentes ni íconos por CDN: tipografía del sistema e íconos SVG en línea.
 
 ## Despliegue
 
-### Opción 1: GitHub Pages
-1. Sube los archivos a un repositorio de GitHub
-2. Activa GitHub Pages en la configuración del repositorio
-3. La página estará disponible en `https://tuusuario.github.io/turepositorio`
-
-### Opción 2: Servidor Web
-1. Sube los archivos a tu servidor web
-2. Asegúrate de que el servidor sirva archivos estáticos
-3. La página estará disponible en tu dominio
-
-### Opción 3: Netlify/Vercel
-1. Conecta tu repositorio a Netlify o Vercel
-2. Configura el directorio raíz como `download_page`
-3. Despliega automáticamente
-
-## Optimización
-
-### Rendimiento
-- Las imágenes están optimizadas con CSS
-- El JavaScript es ligero y eficiente
-- Los estilos están minificados conceptualmente
-
-### SEO
-- Meta tags incluidos
-- Estructura semántica HTML5
-- Títulos y descripciones optimizados
-
-### Accesibilidad
-- Navegación por teclado
-- Contraste de colores adecuado
-- Textos alternativos para iconos
-
-## Personalización Avanzada
-
-### Añadir Nuevas Secciones
-1. Copia la estructura de una sección existente
-2. Modifica el contenido y estilos
-3. Añade la navegación correspondiente
-
-### Modificar Animaciones
-Las animaciones están en `styles.css`:
-- `@keyframes stars` para las estrellas
-- Transiciones en elementos interactivos
-- Efectos de hover personalizables
-
-### Integrar Analytics
-Añade Google Analytics o similar en el `<head>` del HTML:
-```html
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=TU-ID"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'TU-ID');
-</script>
-```
-
-## Soporte
-
-Si necesitas ayuda para personalizar la página:
-1. Revisa los comentarios en el código
-2. Modifica las variables CSS para cambios de color
-3. Edita el HTML para cambios de contenido
-4. Ajusta el JavaScript para nuevas funcionalidades
-
-## Licencia
-
-Esta página está diseñada para ser utilizada libremente para promocionar tu editor de Ren'Py. Puedes modificar y distribuir según tus necesidades.
+Publicar la raíz del repositorio con GitHub Pages. El sitio no requiere pasos de compilación.
