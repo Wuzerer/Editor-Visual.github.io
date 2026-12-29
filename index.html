@@ -3,400 +3,323 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ren'Py Visual Editor - Editor Visual Profesional</title>
+    <title>RynEditor — Editor visual de novelas visuales para Ren'Py</title>
+    <meta name="description" content="RynEditor es un editor visual para Ren'Py: armá diálogos, escenas y decisiones en pantalla y exportá un proyecto completo listo para abrir en Ren'Py. App web instalable y Android.">
+    <meta name="theme-color" content="#0b0a09">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="RynEditor — Editor visual para Ren'Py">
+    <meta property="og:description" content="Armá tu novela visual en pantalla. RynEditor escribe el script y exporta el proyecto completo para Ren'Py.">
+    <meta property="og:image" content="assets/capturas/editor-script.webp">
+    <link rel="icon" href="assets/favicon.ico" sizes="any">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <div class="stars"></div>
-    <div class="stars2"></div>
-    <div class="stars3"></div>
-    
-    <header class="header">
-        <div class="container">
-            <div class="logo">
-                <i class="fas fa-gamepad"></i>
-                <h1>Ren'Py Visual Editor</h1>
-            </div>
-            <nav class="nav">
-                <a href="#features">Características</a>
-                <a href="#gallery">Galería</a>
-                <a href="#downloads">Descargas</a>
-                <a href="#roadmap">Roadmap</a>
-                <a href="#support">Soporte</a>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="top">
+        <div class="wrap header-inner">
+            <a class="brand" href="#top" aria-label="RynEditor, inicio">
+                <img src="assets/logo-mark.webp" width="44" height="44" alt="">
+                <span>RynEditor</span>
+            </a>
+
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+
+            <nav id="site-nav" class="site-nav" aria-label="Principal">
+                <a href="#que-hace">Qué hace</a>
+                <a href="#elementos">Elementos</a>
+                <a href="#capturas">Capturas</a>
+                <a href="#descarga">Descarga</a>
+                <a class="nav-discord" href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">
+                    Discord
+                    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 16l-2 3M16 16l2 3M7 7c3-1.5 7-1.5 10 0 2 3 2.5 6.5 2 10-1.5 1-3 1.8-4.5 2l-1-2.5M9 16.5l-1 2.5c-1.5-.2-3-1-4.5-2-.5-3.5 0-7 2-10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="btn btn-primary btn-sm nav-cta" href="https://bitterstudio.itch.io/ryneditor" target="_blank" rel="noopener noreferrer">Descargar</a>
             </nav>
         </div>
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h2 class="hero-title">Editor Visual Profesional para Ren'Py</h2>
-                    <p class="hero-subtitle">Crea visual novels de manera intuitiva y eficiente con nuestro editor visual avanzado</p>
-                    <div class="hero-buttons">
-                        <a href="#downloads" class="btn btn-primary">
-                            <i class="fas fa-download"></i>
-                            Descargar Ahora
-                        </a>
-                        <a href="#features" class="btn btn-secondary">
-                            <i class="fas fa-info-circle"></i>
-                            Ver Características
-                        </a>
+    <main id="contenido">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="wrap">
+                <div class="hero-top">
+                    <div class="hero-copy">
+                        <p class="hero-meta">
+                            <span class="confetti" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                            RynEditor 1.0.3 · Editor visual para Ren'Py
+                        </p>
+                        <h1 id="hero-title">Armá tu novela visual en pantalla. RynEditor escribe el script.</h1>
                     </div>
-                </div>
-                <div class="hero-image">
-                    <div class="editor-preview">
-                        <div class="preview-header">
-                            <div class="preview-dots">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-                        </div>
-                        <div class="preview-content">
-                            <div class="preview-sidebar">
-                                <div class="preview-panel">
-                                    <h4>Escenas</h4>
-                                    <div class="preview-item">Escena 1</div>
-                                    <div class="preview-item active">Escena 2</div>
-                                    <div class="preview-item">Escena 3</div>
-                                </div>
-                            </div>
-                            <div class="preview-main">
-                                <div class="preview-character">
-                                    <div class="character-sprite"></div>
-                                    <div class="character-name">Eileen</div>
-                                </div>
-                                <div class="preview-dialog">
-                                    "¡Hola! ¿Cómo estás hoy?"
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <section id="features" class="features">
-            <div class="container">
-                <h2 class="section-title">Características Principales</h2>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-eye"></i>
-                        </div>
-                        <h3>Editor Visual Intuitivo</h3>
-                        <p>Interfaz gráfica moderna que te permite crear escenas arrastrando y soltando elementos</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h3>Gestión de Personajes</h3>
-                        <p>Sistema completo para manejar sprites, expresiones y diálogos de personajes</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-image"></i>
-                        </div>
-                        <h3>Gestión de Fondos</h3>
-                        <p>Organiza y aplica fondos de manera eficiente con vista previa en tiempo real</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-music"></i>
-                        </div>
-                        <h3>Control de Audio</h3>
-                        <p>Reproduce y gestiona música y efectos de sonido directamente desde el editor</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h3>Generación de Código</h3>
-                        <p>Genera automáticamente código Ren'Py limpio y optimizado</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-save"></i>
-                        </div>
-                        <h3>Sistema de Guardado</h3>
-                        <p>Guarda y carga proyectos con múltiples versiones y respaldos automáticos</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+                    <div class="hero-side">
+                        <p class="hero-lede">Componés escenas, diálogos y decisiones con 15 tipos de elemento, y exportás un proyecto completo listo para abrir en Ren'Py. Si preferís, bajás solo el <code>script.rpy</code>.</p>
 
-        <section id="downloads" class="downloads">
-            <div class="container">
-                <h2 class="section-title">Descargas Disponibles</h2>
-                <div class="download-cards">
-                    <div class="download-card">
-                        <div class="download-header">
-                            <i class="fas fa-puzzle-piece"></i>
-                            <h3>Versión Integrable</h3>
-                        </div>
-                        <div class="download-content">
-                            <p>Para integrar en proyectos Ren'Py existentes</p>
-                            <ul>
-                                <li><i class="fas fa-check"></i> Archivos modulares</li>
-                                <li><i class="fas fa-check"></i> Fácil integración</li>
-                                <li><i class="fas fa-check"></i> Compatible con proyectos existentes</li>
-                                <li><i class="fas fa-check"></i> Personalizable</li>
-                            </ul>
-                            <div class="download-info">
-                                <span class="version">v1.0.0</span>
-                                <span class="size">2.5 MB</span>
-                            </div>
-                            <a href="#" class="btn btn-download">
-                                <i class="fas fa-download"></i>
-                                Descargar Integrable
+                        <div class="actions">
+                            <a class="btn btn-primary" href="https://bitterstudio.itch.io/ryneditor" target="_blank" rel="noopener noreferrer">
+                                Descargar en itch.io
+                                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                             </a>
+                            <a class="btn btn-ghost" href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">Comunidad en Discord</a>
                         </div>
+
+                        <ul class="hero-facts">
+                            <li>App web instalable (PWA)</li>
+                            <li>También para Android</li>
+                            <li>Proyectos en <code>.ryn</code></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <figure class="shot">
+                        <img src="assets/capturas/editor-script.webp" width="1680" height="945" alt="Editor de script de RynEditor: la lista de elementos de un proyecto de ejemplo, con etiqueta, escena, narración, sprite y diálogo." fetchpriority="high" decoding="async">
+                        <figcaption>El editor de script, con un proyecto de ejemplo cargado.</figcaption>
+                    </figure>
+
+                    <figure class="script-slip">
+                        <figcaption>
+                            <span class="slip-file">script.rpy</span>
+                            <span class="slip-tag">exportado por RynEditor</span>
+                        </figcaption>
+                        <pre><code><span class="tok-c"># Generado por RynEditor</span>
+<span class="tok-k">define</span> elena = <span class="tok-k">Character</span>(<span class="tok-s">"Elena"</span>, color=<span class="tok-s">"#ff6b35"</span>)
+<span class="tok-k">default</span> confianza = <span class="tok-n">0</span>
+
+<span class="tok-k">label</span> inicio:
+    <span class="tok-k">scene</span> expression <span class="tok-s">"bg estacion_noche"</span> <span class="tok-k">with</span> Fade(<span class="tok-n">0.8</span>)
+    <span class="tok-s">'La lluvia golpea el techo de la estación. El último tren ya pasó.'</span>
+    <span class="tok-k">show</span> elena neutral <span class="tok-k">at</span> center
+    elena <span class="tok-s">"¿Siempre llegás antes que el último tren?"</span>
+    <span class="tok-k">menu</span>:
+        <span class="tok-s">"Decirle la verdad"</span>:
+            <span class="tok-k">jump</span> ruta_verdad</code></pre>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="que-hace" class="section" aria-labelledby="que-hace-title">
+            <div class="wrap split">
+                <div class="section-head">
+                    <h2 id="que-hace-title">De la pantalla a Ren'Py, sin escribir la sintaxis a mano.</h2>
+                    <p>RynEditor no reemplaza a Ren'Py: lo usa como destino. Vos decidís la historia y el editor se ocupa del código, las definiciones y la estructura del proyecto.</p>
+                </div>
+
+                <div class="feature-groups">
+                    <div class="feature-group">
+                        <h3 class="group-title">Mientras escribís</h3>
+                        <ul class="feature-list">
+                            <li>
+                                <h4>Editor de script visual</h4>
+                                <p>Diálogo, narración, escena, sprites, elecciones, lógica y multimedia en una lista ordenada.</p>
+                            </li>
+                            <li>
+                                <h4>Vista de línea de tiempo</h4>
+                                <p>La secuencia completa de la historia, con filtros por tipo de elemento.</p>
+                            </li>
+                            <li>
+                                <h4>Mapa de decisiones</h4>
+                                <p>Seguís cada rama y ves a qué etiqueta salta cada elección del jugador.</p>
+                            </li>
+                            <li>
+                                <h4>Variables y flags</h4>
+                                <p>Administrás el estado del juego en un panel, sin escribir código.</p>
+                            </li>
+                            <li>
+                                <h4>Personajes</h4>
+                                <p>Sprites, color de diálogo y voz para cada personaje.</p>
+                            </li>
+                            <li>
+                                <h4>Vista previa</h4>
+                                <p>Recorrés los elementos dentro del editor antes de exportar.</p>
+                            </li>
+                            <li>
+                                <h4>Plantillas y guías</h4>
+                                <p>Guías integradas para quien arranca de cero con Ren'Py.</p>
+                            </li>
+                            <li>
+                                <h4>Gestión de archivos</h4>
+                                <p>Fondos, sprites, música, efectos y videos organizados en un solo lugar.</p>
+                            </li>
+                        </ul>
                     </div>
 
-                    <div class="download-card featured">
-                        <div class="download-badge">Recomendado</div>
-                        <div class="download-header">
-                            <i class="fas fa-rocket"></i>
-                            <h3>Versión Standalone</h3>
-                        </div>
-                        <div class="download-content">
-                            <p>Proyecto completo listo para usar</p>
-                            <ul>
-                                <li><i class="fas fa-check"></i> Proyecto completo incluido</li>
-                                <li><i class="fas fa-check"></i> Sin necesidad de copiar archivos</li>
-                                <li><i class="fas fa-check"></i> Configuración preestablecida</li>
-                                <li><i class="fas fa-check"></i> Ejemplos incluidos</li>
-                            </ul>
-                            <div class="download-info">
-                                <span class="version">v1.0.0</span>
-                                <span class="size">15.2 MB</span>
-                            </div>
-                            <a href="#" class="btn btn-download featured">
-                                <i class="fas fa-download"></i>
-                                Descargar Standalone
-                            </a>
-                        </div>
+                    <div class="feature-group">
+                        <h3 class="group-title">Al exportar</h3>
+                        <ul class="feature-list">
+                            <li>
+                                <h4>Script listo para usar</h4>
+                                <p>Descargás un <code>script.rpy</code> generado por RynEditor, con definiciones de personajes, variables y flags.</p>
+                            </li>
+                            <li>
+                                <h4>Proyecto completo</h4>
+                                <p>Exportás <code>script.rpy</code>, <code>definitions.rpy</code>, <code>gui.rpy</code>, imágenes, audio y videos con la estructura que pide Ren'Py.</p>
+                            </li>
+                            <li>
+                                <h4>Formato propio <code>.ryn</code></h4>
+                                <p>Guardás el proyecto con su respaldo para volver a abrirlo cuando quieras.</p>
+                            </li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="gallery" class="gallery">
-            <div class="container">
-                <h2 class="section-title">Galería del Editor</h2>
-                <p class="section-subtitle">Descubre cómo se ve el editor en acción con estas capturas de pantalla</p>
-                
-                <div class="gallery-grid">
-                    <div class="gallery-item" data-image="1">
-                        <div class="gallery-image">
-                            <div class="image-placeholder">
-                                <i class="fas fa-image"></i>
-                                <span>Vista Principal del Editor</span>
-                            </div>
-                        </div>
-                        <div class="gallery-caption">
-                            <h3>Interfaz Principal</h3>
-                            <p>Vista general del editor con todas las herramientas disponibles</p>
-                        </div>
-                    </div>
-                    
-                    <div class="gallery-item" data-image="2">
-                        <div class="gallery-image">
-                            <div class="image-placeholder">
-                                <i class="fas fa-image"></i>
-                                <span>Gestión de Personajes</span>
-                            </div>
-                        </div>
-                        <div class="gallery-caption">
-                            <h3>Gestión de Personajes</h3>
-                            <p>Sistema completo para manejar sprites y expresiones</p>
-                        </div>
-                    </div>
-                    
-                    <div class="gallery-item" data-image="3">
-                        <div class="gallery-image">
-                            <div class="image-placeholder">
-                                <i class="fas fa-image"></i>
-                                <span>Editor de Escenas</span>
-                            </div>
-                        </div>
-                        <div class="gallery-caption">
-                            <h3>Editor de Escenas</h3>
-                            <p>Creación visual de escenas con arrastrar y soltar</p>
-                        </div>
-                    </div>
-                    
-                    <div class="gallery-item" data-image="4">
-                        <div class="gallery-image">
-                            <div class="image-placeholder">
-                                <i class="fas fa-image"></i>
-                                <span>Gestión de Fondos</span>
-                            </div>
-                        </div>
-                        <div class="gallery-caption">
-                            <h3>Gestión de Fondos</h3>
-                            <p>Organización y aplicación de fondos de manera eficiente</p>
-                        </div>
-                    </div>
-                    
-                    <div class="gallery-item" data-image="5">
-                        <div class="gallery-image">
-                            <div class="image-placeholder">
-                                <i class="fas fa-image"></i>
-                                <span>Control de Audio</span>
-                            </div>
-                        </div>
-                        <div class="gallery-caption">
-                            <h3>Control de Audio</h3>
-                            <p>Reproducción y gestión de música y efectos de sonido</p>
-                        </div>
-                    </div>
-                    
-                    <div class="gallery-item" data-image="6">
-                        <div class="gallery-image">
-                            <div class="image-placeholder">
-                                <i class="fas fa-image"></i>
-                                <span>Vista Previa</span>
-                            </div>
-                        </div>
-                        <div class="gallery-caption">
-                            <h3>Vista Previa</h3>
-                            <p>Visualización en tiempo real de las escenas creadas</p>
-                        </div>
-                    </div>
+        <section id="elementos" class="section" aria-labelledby="elementos-title">
+            <div class="wrap">
+                <div class="section-head wide">
+                    <h2 id="elementos-title">15 tipos de elemento</h2>
+                    <p>Cada elemento del editor se traduce a Ren'Py válido. Estos son todos los que trae RynEditor 1.0.3.</p>
                 </div>
-                
-                <div class="gallery-controls">
-                    <button class="gallery-btn prev-btn">
-                        <i class="fas fa-chevron-left"></i>
-                    </button>
-                    <div class="gallery-dots">
-                        <span class="dot active" data-slide="0"></span>
-                        <span class="dot" data-slide="1"></span>
-                        <span class="dot" data-slide="2"></span>
-                        <span class="dot" data-slide="3"></span>
-                        <span class="dot" data-slide="4"></span>
-                        <span class="dot" data-slide="5"></span>
-                    </div>
-                    <button class="gallery-btn next-btn">
-                        <i class="fas fa-chevron-right"></i>
-                    </button>
-                </div>
+
+                <ul class="element-grid">
+                    <li class="el el-blue"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Diálogo</span><span class="el-desc">Lo que dice un personaje</span></li>
+                    <li class="el el-green"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Narración</span><span class="el-desc">Texto sin personaje</span></li>
+                    <li class="el el-orange"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Escena</span><span class="el-desc">Cambia el fondo, con transición</span></li>
+                    <li class="el el-pink"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Mostrar / ocultar sprite</span><span class="el-desc">Personaje en pantalla y su expresión</span></li>
+                    <li class="el el-amber"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Elección</span><span class="el-desc">Menú de opciones para el jugador</span></li>
+                    <li class="el el-orange"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Salto</span><span class="el-desc">Va a otra etiqueta del script</span></li>
+                    <li class="el el-green"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Etiqueta</span><span class="el-desc">Punto de referencia de la historia</span></li>
+                    <li class="el el-amber"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Condición</span><span class="el-desc">Lógica condicional en el guion</span></li>
+                    <li class="el el-blue"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Variable</span><span class="el-desc">Guarda y modifica datos</span></li>
+                    <li class="el el-pink"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Flag</span><span class="el-desc">Marca un estado del juego</span></li>
+                    <li class="el el-amber"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Transición</span><span class="el-desc">Efecto entre escenas o elementos</span></li>
+                    <li class="el el-blue"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Video</span><span class="el-desc">Reproduce un archivo de video</span></li>
+                    <li class="el el-pink"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Movie sprite</span><span class="el-desc">Sprite animado con video</span></li>
+                    <li class="el el-amber"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Movie cutscene</span><span class="el-desc">Cutscene de video dentro de la historia</span></li>
+                    <li class="el el-orange"><i class="el-dot" aria-hidden="true"></i><span class="el-name">Setup del protagonista</span><span class="el-desc">Pide el nombre del jugador al inicio</span></li>
+                </ul>
             </div>
         </section>
 
-        <section id="roadmap" class="roadmap">
-            <div class="container">
-                <h2 class="section-title">Roadmap - Próximas Características</h2>
-                <div class="roadmap-timeline">
-                    <div class="roadmap-item">
-                        <div class="roadmap-date">Q1 2025</div>
-                        <div class="roadmap-content">
-                            <h3>Sistema de Condiciones y Flags</h3>
-                            <p>Implementación de variables condicionales y sistema de flags para crear ramificaciones complejas en la historia</p>
-                            <ul>
-                                <li>Editor de condiciones visual</li>
-                                <li>Gestión de variables de estado</li>
-                                <li>Sistema de flags persistentes</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="roadmap-item">
-                        <div class="roadmap-date">Q2 2025</div>
-                        <div class="roadmap-content">
-                            <h3>Editor de Transiciones Avanzado</h3>
-                            <p>Herramientas avanzadas para crear transiciones personalizadas entre escenas</p>
-                            <ul>
-                                <li>Editor de transiciones visual</li>
-                                <li>Efectos de transición personalizados</li>
-                                <li>Biblioteca de transiciones predefinidas</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="roadmap-item">
-                        <div class="roadmap-date">Q3 2025</div>
-                        <div class="roadmap-content">
-                            <h3>Sistema de Minijuegos</h3>
-                            <p>Integración de minijuegos interactivos directamente en el editor</p>
-                            <ul>
-                                <li>Editor de minijuegos visual</li>
-                                <li>Templates de minijuegos populares</li>
-                                <li>Sistema de puntuación integrado</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="roadmap-item">
-                        <div class="roadmap-date">Q4 2025</div>
-                        <div class="roadmap-content">
-                            <h3>Exportación Multiplataforma</h3>
-                            <p>Exportación directa a múltiples plataformas desde el editor</p>
-                            <ul>
-                                <li>Exportación a Android/iOS</li>
-                                <li>Exportación a Web</li>
-                                <li>Optimización automática de assets</li>
-                            </ul>
-                        </div>
-                    </div>
+        <section id="capturas" class="section" aria-labelledby="capturas-title">
+            <div class="wrap">
+                <div class="section-head wide">
+                    <h2 id="capturas-title">Capturas reales</h2>
+                    <p>RynEditor 1.0.3 con un proyecto de ejemplo cargado. Tocá una captura para verla en grande.</p>
                 </div>
+
+                <ul class="gallery-grid">
+                    <li class="gal-item gal-wide">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/linea-de-tiempo.webp" data-title="Línea de tiempo" data-desc="La secuencia completa de la historia, con filtros por tipo de elemento." aria-label="Ampliar captura: Línea de tiempo">
+                            <img src="assets/capturas/linea-de-tiempo.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Vista de línea de tiempo de RynEditor con 17 elementos ordenados y filtros por tipo.">
+                        </button>
+                        <p class="gal-cap"><strong>Línea de tiempo</strong><span>La secuencia completa, con filtros por tipo de elemento.</span></p>
+                    </li>
+                    <li class="gal-item">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/bienvenida.webp" data-title="Bienvenida" data-desc="La pantalla de bienvenida de RynEditor, con Ryn-chan." aria-label="Ampliar captura: Bienvenida">
+                            <img src="assets/capturas/bienvenida.webp" width="720" height="735" loading="lazy" decoding="async" alt="Pantalla de bienvenida de RynEditor con la mascota Ryn-chan sobre un fondo naranja.">
+                        </button>
+                        <p class="gal-cap"><strong>Bienvenida</strong><span>La primera pantalla, con Ryn-chan.</span></p>
+                    </li>
+                    <li class="gal-item">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/personajes.webp" data-title="Personajes" data-desc="Panel de personajes: Elena, Mateo y Lucía, con sus sprites y color de diálogo." aria-label="Ampliar captura: Personajes">
+                            <img src="assets/capturas/personajes.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Panel lateral de personajes de RynEditor con las fichas de Elena, Mateo y Lucía y sus sprites.">
+                        </button>
+                        <p class="gal-cap"><strong>Personajes</strong><span>Sprites, color de diálogo y configuración del protagonista.</span></p>
+                    </li>
+                    <li class="gal-item">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/vista-previa.webp" data-title="Vista previa" data-desc="La vista previa del elemento actual, abierta junto al editor." aria-label="Ampliar captura: Vista previa">
+                            <img src="assets/capturas/vista-previa.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Vista previa de RynEditor abierta a la derecha del editor, mostrando el texto de un elemento de narración.">
+                        </button>
+                        <p class="gal-cap"><strong>Vista previa</strong><span>El elemento actual, revisado dentro del editor.</span></p>
+                    </li>
+                    <li class="gal-item">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/variables-y-flags.webp" data-title="Variables y flags" data-desc="El panel de variables y flags del proyecto." aria-label="Ampliar captura: Variables y flags">
+                            <img src="assets/capturas/variables-y-flags.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Panel de variables y flags de RynEditor con la variable confianza del proyecto de ejemplo.">
+                        </button>
+                        <p class="gal-cap"><strong>Variables y flags</strong><span>El estado del juego, en un panel.</span></p>
+                    </li>
+                </ul>
             </div>
         </section>
 
-        <section id="support" class="support">
-            <div class="container">
-                <h2 class="section-title">Soporte y Comunidad</h2>
-                <div class="support-grid">
-                    <div class="support-card">
-                        <i class="fab fa-discord"></i>
-                        <h3>Discord</h3>
-                        <p>Únete a nuestra comunidad para obtener ayuda y compartir experiencias</p>
-                        <a href="#" class="btn btn-outline">Unirse al Discord</a>
+        <section class="dev" aria-labelledby="dev-title">
+            <div class="wrap dev-grid">
+                <h2 id="dev-title">En desarrollo</h2>
+                <ul class="dev-list">
+                    <li>
+                        <span class="confetti-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                        <div>
+                            <h3>Colaboración en tiempo real</h3>
+                            <p>Todavía no está disponible en la app.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="confetti-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                        <div>
+                            <h3>Funciones de IA</h3>
+                            <p>Todavía no están disponibles en la app.</p>
+                        </div>
+                    </li>
+                </ul>
+                <p class="dev-note">No hay fechas prometidas. Si querés enterarte cuando salgan, pasate por Discord.</p>
+            </div>
+        </section>
+
+        <section id="descarga" class="section download" aria-labelledby="descarga-title">
+            <div class="wrap download-grid">
+                <div>
+                    <h2 id="descarga-title">Descargá RynEditor 1.0.3</h2>
+                    <p>La descarga está en itch.io. RynEditor corre en el navegador como app web instalable (PWA) y también viene empaquetado para Android.</p>
+
+                    <div class="actions">
+                        <a class="btn btn-primary btn-lg" href="https://bitterstudio.itch.io/ryneditor" target="_blank" rel="noopener noreferrer">
+                            Ir a la descarga en itch.io
+                            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a class="btn btn-ghost" href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">Pedir ayuda en Discord</a>
                     </div>
-                    <div class="support-card">
-                        <i class="fab fa-github"></i>
-                        <h3>GitHub</h3>
-                        <p>Reporta bugs, solicita características y contribuye al desarrollo</p>
-                        <a href="#" class="btn btn-outline">Ver en GitHub</a>
-                    </div>
-                    <div class="support-card">
-                        <i class="fas fa-book"></i>
-                        <h3>Documentación</h3>
-                        <p>Guías completas y tutoriales para aprovechar al máximo el editor</p>
-                        <a href="#" class="btn btn-outline">Leer Documentación</a>
-                    </div>
+
+                    <p class="download-fine">Los proyectos se guardan en <code>.ryn</code> y se exportan como proyecto Ren'Py completo: <code>script.rpy</code>, <code>definitions.rpy</code>, <code>gui.rpy</code>, imágenes, audio y videos.</p>
                 </div>
+
+                <figure class="host">
+                    <img src="assets/ryn-chan.webp" width="520" height="520" loading="lazy" decoding="async" alt="Ryn-chan, la mascota de RynEditor, saludando con la mano.">
+                    <figcaption>Ryn-chan te espera en Discord.</figcaption>
+                </figure>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Ren'Py Visual Editor</h4>
-                    <p>El editor visual más avanzado para crear visual novels con Ren'Py</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Enlaces</h4>
-                    <a href="#features">Características</a>
-                    <a href="#downloads">Descargas</a>
-                    <a href="#roadmap">Roadmap</a>
-                </div>
-                <div class="footer-section">
-                    <h4>Soporte</h4>
-                    <a href="#support">Discord</a>
-                    <a href="#support">GitHub</a>
-                    <a href="#support">Documentación</a>
-                </div>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div class="footer-brand">
+                <a class="brand" href="#top" aria-label="RynEditor, inicio">
+                    <img src="assets/logo-mark.webp" width="40" height="40" alt="">
+                    <span>RynEditor</span>
+                </a>
+                <p>Editor visual de novelas visuales para Ren'Py.</p>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Ren'Py Visual Editor. Todos los derechos reservados.</p>
-            </div>
+            <nav class="footer-nav" aria-label="Enlaces del pie">
+                <a href="https://bitterstudio.itch.io/ryneditor" target="_blank" rel="noopener noreferrer">itch.io</a>
+                <a href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">Discord</a>
+                <a href="#que-hace">Qué hace</a>
+                <a href="#capturas">Capturas</a>
+            </nav>
+            <p class="footer-meta">RynEditor 1.0.3 · Capturas de la app real.</p>
         </div>
     </footer>
+
+    <dialog id="lightbox" class="lightbox" aria-label="Captura ampliada">
+        <button class="lb-close" type="button" aria-label="Cerrar">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="lb-nav lb-prev" type="button" aria-label="Captura anterior">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <figure class="lb-figure">
+            <img id="lb-img" alt="">
+            <figcaption id="lb-cap"></figcaption>
+        </figure>
+        <button class="lb-nav lb-next" type="button" aria-label="Siguiente captura">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+    </dialog>
 
     <script src="script.js"></script>
 </body>
