@@ -1,13 +1,24 @@
 {
   "files": {
-    "main.css": "./static/css/main.b195d227.css",
-    "main.js": "./static/js/main.bca38cef.js",
+    "main.css": "./static/css/main.c7f3bc7b.css",
+    "main.js": "./static/js/main.b9add0db.js",
+    "static/media/blossom.png": "./static/media/blossom.1024c6f43cad7639ba52.png",
+    "static/media/medallion.jpg": "./static/media/medallion.e6b93206f9a112063982.jpg",
+    "static/media/feather.png": "./static/media/feather.ae3ff5ecf40e309f950a.png",
+    "static/media/cormorant-garamond-600.woff2": "./static/media/cormorant-garamond-600.ed9f3c30107a8073674c.woff2",
+    "static/media/cormorant-garamond-600-italic.woff2": "./static/media/cormorant-garamond-600-italic.9424f1687e79d0860a88.woff2",
+    "static/media/spectral-600.woff2": "./static/media/spectral-600.b2dad407a18ce32e521b.woff2",
+    "static/media/spectral-500.woff2": "./static/media/spectral-500.2d6f0a150033fc5e79fe.woff2",
+    "static/media/spectral-400-italic.woff2": "./static/media/spectral-400-italic.70e2fe713ad05587579f.woff2",
+    "static/media/spectral-400.woff2": "./static/media/spectral-400.570a43d0601bf1073bc2.woff2",
+    "static/media/paper.jpg": "./static/media/paper.8c48b3482e18240c7be3.jpg",
+    "static/media/wood.jpg": "./static/media/wood.bc8cf3739b12adde86da.jpg",
     "index.html": "./index.html",
-    "main.b195d227.css.map": "./static/css/main.b195d227.css.map",
-    "main.bca38cef.js.map": "./static/js/main.bca38cef.js.map"
+    "main.c7f3bc7b.css.map": "./static/css/main.c7f3bc7b.css.map",
+    "main.b9add0db.js.map": "./static/js/main.b9add0db.js.map"
   },
   "entrypoints": [
-    "static/css/main.b195d227.css",
-    "static/js/main.bca38cef.js"
+    "static/css/main.c7f3bc7b.css",
+    "static/js/main.b9add0db.js"
   ]
 }
