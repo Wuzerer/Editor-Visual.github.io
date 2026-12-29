@@ -1,0 +1,6 @@
+{
+  "title": "chore(editor): build PR #43 (NVL, python/init python, persistent)",
+  "head": "feat/editor-build-p2",
+  "base": "main",
+  "body": "Actualiza el editor en vivo (/editor/) con el build de editor20212 PR #43 (tanda P2): modo NVL, bloques Python e init python, nvl clear y variables/flags persistentes."
+}
