@@ -1,10 +1,10 @@
 // Service Worker de RynEditor (PWA) con sello de build.
-// scripts/stamp-build.js reemplaza 1.0.3-20261230T132616-c62f359 al publicar, así que el
+// scripts/stamp-build.js reemplaza 1.0.3-20261230T160132-3caa10c al publicar, así que el
 // contenido de este archivo cambia en cada build y el navegador detecta la
 // versión nueva sin depender del cache HTTP de index.html.
 // El SW puede servirse desde la raíz o desde una subruta (por ejemplo /editor/
 // en GitHub Pages): todo se calcula relativo a su scope.
-const BUILD_ID = '1.0.3-20261230T132616-c62f359';
+const BUILD_ID = '1.0.3-20261230T160132-3caa10c';
 const CACHE_PREFIX = 'ryneditor-';
 const CACHE_NAME = `${CACHE_PREFIX}v4-${BUILD_ID}`;
 const SCOPE_URL = new URL(self.registration.scope);
@@ -12,24 +12,105 @@ const SCOPE_PATH = SCOPE_URL.pathname;
 const SCOPE_ORIGIN = SCOPE_URL.origin;
 const STATIC_PREFIX = new URL('static/', SCOPE_URL).pathname;
 const VERSION_FILE = new URL('version.json', SCOPE_URL).pathname;
-const ACK_TIMEOUT_MS = 2500;
+const ACK_TIMEOUT_MS = 4000;
+const SHELL_URL = new URL('./', SCOPE_URL).href;
+const SHELL_ASSET_PATTERN = /(?:src|href)\s*=\s*["']([^"']+)["']/g;
 
 // Pestañas que contestaron el ping (páginas con el código nuevo).
+// Se poda en cada ping y se acota para que no crezca sin límite.
 const ackedClients = new Set();
+const MAX_ACKED_CLIENTS = 32;
 // Evita navegar dos veces a una página vieja durante la misma activación.
 let legacyNavigationDone = false;
 
-// Instalar: activar sin esperar a que se cierren las pestañas viejas.
-self.addEventListener('install', () => {
+function rememberAck(clientId) {
+  if (!clientId) return;
+  if (ackedClients.has(clientId)) {
+    // Reinsertar al final para conservar el orden de llegada.
+    ackedClients.delete(clientId);
+  } else if (ackedClients.size >= MAX_ACKED_CLIENTS) {
+    const oldest = ackedClients.values().next().value;
+    if (oldest !== undefined) ackedClients.delete(oldest);
+  }
+  ackedClients.add(clientId);
+}
+
+function pruneAckedClients(windowIds) {
+  for (const id of Array.from(ackedClients)) {
+    if (!windowIds.has(id)) ackedClients.delete(id);
+  }
+}
+
+// Precarga el shell (index.html y sus assets estáticos) en Cache Storage.
+// La primera visita no pasa por el fetch del SW, así que sin esto la primera
+// recarga sin conexión depende de la caché HTTP del navegador.
+async function precacheShell() {
+  let cache;
+  try {
+    cache = await caches.open(CACHE_NAME);
+  } catch (error) {
+    return;
+  }
+  let response;
+  try {
+    response = await fetch(SHELL_URL, { cache: 'no-cache' });
+  } catch (error) {
+    return;
+  }
+  if (!response || !response.ok) return;
+  let html = '';
+  try {
+    html = await response.clone().text();
+    await cache.put(SHELL_URL, response.clone());
+  } catch (error) {
+    return;
+  }
+  const assetUrls = new Set();
+  try {
+    assetUrls.add(new URL('manifest.json', SCOPE_URL).href);
+  } catch (error) {
+    // Sin manifest: seguimos con los assets del HTML.
+  }
+  const pattern = new RegExp(SHELL_ASSET_PATTERN.source, 'g');
+  let match;
+  while ((match = pattern.exec(html)) !== null) {
+    const raw = match[1];
+    if (!raw || raw.startsWith('data:') || raw.startsWith('#')) continue;
+    try {
+      const assetUrl = new URL(raw, SHELL_URL);
+      if (assetUrl.origin !== SCOPE_ORIGIN) continue;
+      if (!assetUrl.pathname.startsWith(SCOPE_PATH)) continue;
+      assetUrls.add(assetUrl.href);
+    } catch (error) {
+      // Referencia inválida: se ignora.
+    }
+  }
+  await Promise.all(Array.from(assetUrls).map(async (assetUrl) => {
+    try {
+      const assetResponse = await fetch(assetUrl, { cache: 'no-cache' });
+      if (assetResponse && assetResponse.ok) {
+        await cache.put(assetUrl, assetResponse);
+      }
+    } catch (error) {
+      // Un asset que falla no impide cachear los demás.
+    }
+  }));
+}
+
+// Instalar: precachear el shell y activar sin esperar a que se cierren las pestañas viejas.
+self.addEventListener('install', (event) => {
   self.skipWaiting();
+  const work = precacheShell().catch(() => undefined);
+  if (event && typeof event.waitUntil === 'function') {
+    event.waitUntil(work);
+  }
 });
 
 // Los clientes contestan RYN_SW_ACK cuando escuchan el ping de una versión nueva.
 self.addEventListener('message', (event) => {
   const data = event.data || {};
   if (data.type === 'RYN_SW_ACK' || data.type === 'RYN_PAGE_READY') {
-    const id = event.source && event.source.id;
-    if (id) ackedClients.add(id);
+    rememberAck(event.source && event.source.id);
   }
   if (data.type === 'RYN_WHO_ARE_YOU') {
     try {
@@ -54,6 +135,7 @@ async function pingWindows() {
     return;
   }
   if (!windows.length) return;
+  pruneAckedClients(new Set(windows.map((client) => client.id)));
 
   for (const client of windows) {
     try {
@@ -70,13 +152,16 @@ async function pingWindows() {
   }
 
   // Una página nueva contesta el ping y decide ella misma cuándo recargar.
-  // Una página de un build viejo no conoce el ping: se navega a la fuerza.
+  // Una página de un build viejo no conoce el ping: se navega a la fuerza,
+  // pero solo si hay más de una pestaña abierta. Con una sola pestaña no hay
+  // conflicto de versiones y recargarla a mitad de la carga puede perder estado.
+  if (windows.length <= 1) return;
   if (legacyNavigationDone) return;
+  const pending = windows.filter((client) => !ackedClients.has(client.id));
+  if (!pending.length) return;
   legacyNavigationDone = true;
   await Promise.all(
-    windows
-      .filter((client) => !ackedClients.has(client.id))
-      .map((client) => client.navigate(client.url).catch(() => undefined))
+    pending.map((client) => client.navigate(client.url).catch(() => undefined))
   );
 }
 
@@ -104,7 +189,7 @@ self.addEventListener('fetch', (event) => {
         .catch(async () => {
           const cached = await caches.match(request);
           if (cached) return cached;
-          const shell = await caches.match(SCOPE_PATH);
+          const shell = (await caches.match(SHELL_URL)) || (await caches.match(SCOPE_PATH));
           if (shell) return shell;
           return Response.error();
         })

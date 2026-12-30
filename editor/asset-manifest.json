@@ -1,9 +1,9 @@
 {
   "files": {
-    "main.css": "./static/css/main.b1d2d372.css",
-    "main.js": "./static/js/main.56c51f06.js",
+    "main.css": "./static/css/main.fae57332.css",
+    "main.js": "./static/js/main.df15edd6.js",
     "static/media/blossom.png": "./static/media/blossom.1024c6f43cad7639ba52.png",
-    "static/media/medallion.jpg": "./static/media/medallion.e6b93206f9a112063982.jpg",
+    "static/media/medallion.jpg": "./static/media/medallion.67728579eb7fcc3cc321.jpg",
     "static/media/feather.png": "./static/media/feather.ae3ff5ecf40e309f950a.png",
     "static/media/cormorant-garamond-600.woff2": "./static/media/cormorant-garamond-600.ed9f3c30107a8073674c.woff2",
     "static/media/cormorant-garamond-600-italic.woff2": "./static/media/cormorant-garamond-600-italic.9424f1687e79d0860a88.woff2",
@@ -14,11 +14,11 @@
     "static/media/paper.jpg": "./static/media/paper.8c48b3482e18240c7be3.jpg",
     "static/media/wood.jpg": "./static/media/wood.bc8cf3739b12adde86da.jpg",
     "index.html": "./index.html",
-    "main.b1d2d372.css.map": "./static/css/main.b1d2d372.css.map",
-    "main.56c51f06.js.map": "./static/js/main.56c51f06.js.map"
+    "main.fae57332.css.map": "./static/css/main.fae57332.css.map",
+    "main.df15edd6.js.map": "./static/js/main.df15edd6.js.map"
   },
   "entrypoints": [
-    "static/css/main.b1d2d372.css",
-    "static/js/main.56c51f06.js"
+    "static/css/main.fae57332.css",
+    "static/js/main.df15edd6.js"
   ]
 }
