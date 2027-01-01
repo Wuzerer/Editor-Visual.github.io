@@ -23,8 +23,8 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "orientation": "landscape",
-  "theme_color": "#4a9eff",
+  "orientation": "any",
+  "theme_color": "#20120D",
   "background_color": "#1a1a1a",
   "categories": [
     "productivity",
