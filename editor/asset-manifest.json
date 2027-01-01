@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "./static/css/main.7d71a32d.css",
-    "main.js": "./static/js/main.db8e2f18.js",
+    "main.css": "./static/css/main.7a536bab.css",
+    "main.js": "./static/js/main.c92f09ea.js",
     "static/media/blossom.png": "./static/media/blossom.1024c6f43cad7639ba52.png",
     "static/media/medallion.jpg": "./static/media/medallion.67728579eb7fcc3cc321.jpg",
     "static/media/feather.png": "./static/media/feather.ae3ff5ecf40e309f950a.png",
@@ -14,11 +14,11 @@
     "static/media/paper.jpg": "./static/media/paper.8c48b3482e18240c7be3.jpg",
     "static/media/wood.jpg": "./static/media/wood.bc8cf3739b12adde86da.jpg",
     "index.html": "./index.html",
-    "main.7d71a32d.css.map": "./static/css/main.7d71a32d.css.map",
-    "main.db8e2f18.js.map": "./static/js/main.db8e2f18.js.map"
+    "main.7a536bab.css.map": "./static/css/main.7a536bab.css.map",
+    "main.c92f09ea.js.map": "./static/js/main.c92f09ea.js.map"
   },
   "entrypoints": [
-    "static/css/main.7d71a32d.css",
-    "static/js/main.db8e2f18.js"
+    "static/css/main.7a536bab.css",
+    "static/js/main.c92f09ea.js"
   ]
 }
