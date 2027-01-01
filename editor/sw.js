@@ -1,10 +1,10 @@
 // Service Worker de RynEditor (PWA) con sello de build.
-// scripts/stamp-build.js reemplaza 1.2.4-20270101T022014-f9777e3 al publicar, así que el
+// scripts/stamp-build.js reemplaza 1.2.5-20270101T034559-f4d1755 al publicar, así que el
 // contenido de este archivo cambia en cada build y el navegador detecta la
 // versión nueva sin depender del cache HTTP de index.html.
 // El SW puede servirse desde la raíz o desde una subruta (por ejemplo /editor/
 // en GitHub Pages): todo se calcula relativo a su scope.
-const BUILD_ID = '1.2.4-20270101T022014-f9777e3';
+const BUILD_ID = '1.2.5-20270101T034559-f4d1755';
 const CACHE_PREFIX = 'ryneditor-';
 const CACHE_NAME = `${CACHE_PREFIX}v4-${BUILD_ID}`;
 const SCOPE_URL = new URL(self.registration.scope);
