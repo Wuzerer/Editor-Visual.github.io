@@ -1,15 +1,15 @@
 # Landing pública de RynEditor
 
-Sitio estático de una sola página para **RynEditor 1.2.1**, el editor visual de novelas visuales para Ren'Py. No tiene build ni dependencias: es HTML, CSS y JavaScript planos, listos para GitHub Pages.
+Sitio estático de una sola página para **RynEditor 1.2.2**, el editor visual de novelas visuales para Ren'Py. No tiene build ni dependencias: es HTML, CSS y JavaScript planos, listos para GitHub Pages.
 
 ## Qué muestra
 
 - **Héroe**: qué hace RynEditor, con una captura real del editor y un fragmento del `script.rpy` que exporta.
 - **Qué hace**: funciones reales del editor (script visual, línea de tiempo, mapa de decisiones, variables y flags, personajes, vista previa, plantillas y guías, gestión de archivos) y lo que produce al exportar (`script.rpy`, proyecto completo de Ren'Py y respaldo `.ryn`).
-- **15 tipos de elemento**: todos los tipos que trae la versión 1.2.1.
-- **Capturas reales**: cinco capturas de la app tomadas sobre el build de RynEditor 1.2.1 con un proyecto de ejemplo. Se amplían en un visor con teclado (flechas y `Esc`).
+- **15 tipos de elemento**: todos los tipos que trae la versión 1.2.2.
+- **Capturas reales**: cinco capturas de la app tomadas sobre el build de RynEditor 1.2.2 con un proyecto de ejemplo. Se amplían en un visor con teclado (flechas y `Esc`).
 - **En desarrollo**: colaboración en tiempo real y funciones de IA, declaradas como no disponibles y sin fechas prometidas.
-- **Editor en vivo**: el botón principal abre el editor real en `editor/` (build de RynEditor 1.2.1 servido desde este mismo sitio, sin instalar nada).
+- **Editor en vivo**: el botón principal abre el editor real en `editor/` (build de RynEditor 1.2.2 servido desde este mismo sitio, sin instalar nada).
 - **Descarga**: enlace a itch.io y enlace a la comunidad de Discord.
 
 Todo el contenido es el estado real del producto: no hay versiones, tamaños, fechas ni características inventadas.
@@ -25,7 +25,7 @@ No hay enlaces al repositorio de GitHub del editor (es privado) ni a releases p�
 
 ```
 index.html              Página completa
-editor/                 Build de RynEditor 1.2.1 (el editor funcionando en el navegador)
+editor/                 Build de RynEditor 1.2.2 (el editor funcionando en el navegador)
 styles.css              Tokens y estilos (dirección en DISENO.md)
 script.js               Menú móvil y visor de la galería
 DISENO.md               Dirección artística y tokens
@@ -43,7 +43,7 @@ assets/
     variables-y-flags.webp    Galería
 ```
 
-Las capturas salen del build real de RynEditor 1.2.1 (`editor20212/build`) servido en local, con un proyecto de ejemplo cargado en el editor. El logo y Ryn-chan vienen de `editor20212/public/`.
+Las capturas salen del build real de RynEditor 1.2.2 (`editor20212/build`) servido en local, con un proyecto de ejemplo cargado en el editor. El logo y Ryn-chan vienen de `editor20212/public/`.
 
 ## Ver en local
 
