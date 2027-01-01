@@ -1,12 +1,24 @@
 {
   "files": {
-    "main.css": "./static/css/main.3f81ca25.css",
-    "main.js": "./static/js/main.f8386347.js",
+    "main.css": "./static/css/main.28da75fa.css",
+    "main.js": "./static/js/main.29025460.js",
     "static/media/blossom.png": "./static/media/blossom.1024c6f43cad7639ba52.png",
+    "static/media/hoja-3-decisiones.jpg": "./static/media/hoja-3-decisiones.a5c7d8730efac27a4bec.jpg",
     "static/media/medallion.jpg": "./static/media/medallion.67728579eb7fcc3cc321.jpg",
+    "static/media/hoja-1-guion.jpg": "./static/media/hoja-1-guion.a5322a4c58a798a93242.jpg",
+    "static/media/hoja-6-herramientas.jpg": "./static/media/hoja-6-herramientas.e743ddbc7a83b99afe6b.jpg",
+    "static/media/hoja-4-linea-tiempo.jpg": "./static/media/hoja-4-linea-tiempo.e2c4dc0cc49c0c738656.jpg",
+    "static/media/hoja-2-personajes.jpg": "./static/media/hoja-2-personajes.117abfd5b4ecdeafd25c.jpg",
+    "static/media/hoja-5-exportar.jpg": "./static/media/hoja-5-exportar.703c240fd57989ebb9cc.jpg",
+    "static/media/05-exportar-a-renpy.jpg": "./static/media/05-exportar-a-renpy.750133aa526385bd573c.jpg",
+    "static/media/06-guias-y-herramientas.jpg": "./static/media/06-guias-y-herramientas.76ce5c849b778d26794c.jpg",
     "static/media/feather.png": "./static/media/feather.ae3ff5ecf40e309f950a.png",
+    "static/media/04-linea-de-tiempo.jpg": "./static/media/04-linea-de-tiempo.890c34112fa1edefa0fa.jpg",
     "static/media/cormorant-garamond-600.woff2": "./static/media/cormorant-garamond-600.ed9f3c30107a8073674c.woff2",
+    "static/media/01-guion-y-escenas.jpg": "./static/media/01-guion-y-escenas.821c781b7326b109038d.jpg",
+    "static/media/02-personajes-y-fondos.jpg": "./static/media/02-personajes-y-fondos.b8d407ef64f336592884.jpg",
     "static/media/cormorant-garamond-600-italic.woff2": "./static/media/cormorant-garamond-600-italic.9424f1687e79d0860a88.woff2",
+    "static/media/03-decisiones-y-variables.jpg": "./static/media/03-decisiones-y-variables.e9d0140710b6e5de4118.jpg",
     "static/media/spectral-600.woff2": "./static/media/spectral-600.b2dad407a18ce32e521b.woff2",
     "static/media/spectral-500.woff2": "./static/media/spectral-500.2d6f0a150033fc5e79fe.woff2",
     "static/media/spectral-400-italic.woff2": "./static/media/spectral-400-italic.70e2fe713ad05587579f.woff2",
@@ -14,11 +26,11 @@
     "static/media/paper.jpg": "./static/media/paper.8c48b3482e18240c7be3.jpg",
     "static/media/wood.jpg": "./static/media/wood.bc8cf3739b12adde86da.jpg",
     "index.html": "./index.html",
-    "main.3f81ca25.css.map": "./static/css/main.3f81ca25.css.map",
-    "main.f8386347.js.map": "./static/js/main.f8386347.js.map"
+    "main.28da75fa.css.map": "./static/css/main.28da75fa.css.map",
+    "main.29025460.js.map": "./static/js/main.29025460.js.map"
   },
   "entrypoints": [
-    "static/css/main.3f81ca25.css",
-    "static/js/main.f8386347.js"
+    "static/css/main.28da75fa.css",
+    "static/js/main.29025460.js"
   ]
 }
