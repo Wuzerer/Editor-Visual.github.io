@@ -1,16 +1,16 @@
 # Landing pública de RynEditor
 
-Sitio estático de una sola página para **RynEditor 1.4.1**, el editor visual de novelas visuales compatible con Ren'Py. No tiene build ni dependencias: es HTML, CSS y JavaScript planos, listos para GitHub Pages.
+Sitio estático de una sola página para **RynEditor 1.4.2**, el editor visual de novelas visuales compatible con Ren'Py. No tiene build ni dependencias: es HTML, CSS y JavaScript planos, listos para GitHub Pages.
 
 ## Qué muestra
 
 - **Héroe**: qué hace RynEditor (compatible con Ren'Py, con RynPlayer incluido), con una captura real del editor y un fragmento del `script.rpy` que exporta.
 - **Qué hace**: funciones reales del editor y lo que produce al exportar: juego jugable con RynPlayer, proyecto Ren'Py 8.0+ válido, `script.rpy` suelto y respaldo `.ryn`.
 - **Dos caminos, un mismo proyecto**: las dos salidas del mismo `.ryn` (RynPlayer en navegador o PWA, y proyecto Ren'Py válido), con una captura real de la pantalla de título de RynPlayer y la nota de compatibilidad parcial.
-- **34 tipos de elemento**: el catálogo real de RynEditor 1.4.1; la grilla muestra 15 entradas representativas.
-- **Capturas reales**: cinco capturas de la app tomadas sobre el build de RynEditor 1.2.6 con un proyecto de ejemplo. Se amplían en un visor con teclado (flechas y `Esc`). Queda pendiente recapturarlas sobre 1.4.1.
+- **34 tipos de elemento**: el catálogo real de RynEditor 1.4.2; la grilla muestra 15 entradas representativas.
+- **Capturas reales**: seis capturas de la app tomadas sobre el build de RynEditor 1.4.2 con el proyecto de ejemplo «El faro de la bahía». Se amplían en un visor con teclado (flechas y `Esc`).
 - **En desarrollo**: colaboración en tiempo real, funciones de IA y RynPlayer para escritorio, declarados como no disponibles y sin fechas prometidas.
-- **Editor en vivo**: el botón principal abre el editor real en `editor/`. En esta rama `editor/` sigue siendo el build 1.2.6; se sincroniza con el build 1.4.1 al publicar.
+- **Editor en vivo**: el botón principal abre el editor real en `editor/`, con el build 1.4.2 (`1.4.2-20270102T074138-10176ed`).
 - **Descarga**: enlace a itch.io y enlace a la comunidad de Discord.
 
 Todo el contenido es el estado real del producto: no hay versiones, tamaños, fechas ni características inventadas.
@@ -26,7 +26,7 @@ No hay enlaces al repositorio de GitHub del editor (es privado) ni a releases p�
 
 ```
 index.html              Página completa
-editor/                 Build de RynEditor 1.2.6 (se sincroniza con 1.4.1 al publicar)
+editor/                 Build de RynEditor 1.4.2 (1.4.2-20270102T074138-10176ed)
 styles.css              Tokens y estilos (dirección en DISENO.md)
 script.js               Menú móvil y visor de la galería
 DISENO.md               Dirección artística y tokens
@@ -45,7 +45,7 @@ assets/
     rynplayer-titulo.webp     Pantalla de título de RynPlayer («Dos caminos»)
 ```
 
-Las capturas del editor salen del build real de RynEditor 1.2.6 (`editor20212/build`) servido en local, con un proyecto de ejemplo cargado en el editor; quedan pendientes de recapturar sobre 1.4.1. La captura de RynPlayer (`rynplayer-titulo.webp`) salió de la pantalla de título real del build 1.4.0. El logo y Ryn-chan vienen de `editor20212/public/`.
+Las capturas del editor salen del build real de RynEditor 1.4.2 (`editor20212/build`) servido en local, con el proyecto de ejemplo «El faro de la bahía» cargado en el editor. La captura de RynPlayer (`rynplayer-titulo.webp`) salió de la pantalla de título real del build 1.4.0. El logo y Ryn-chan vienen de `editor20212/public/`.
 
 ## Ver en local
 
@@ -57,7 +57,7 @@ Abrir `http://localhost:8080/`.
 
 ## Verificación
 
-- Pantalla real a 390×844 (celular) y 1920×1080 (escritorio) con el navegador: sin desborde horizontal, consola sin errores.
+- Pantalla real a 390×844 (celular), 768×1024 (tableta) y 1440×900 (escritorio) con el navegador: sin desborde horizontal, galería con las seis imágenes cargando y consola sin errores.
 - Menú de celular usable (abre, cierra con `Esc` y devuelve el foco).
 - Visor de capturas con teclado y foco devuelto al botón que lo abrió.
 - Foco visible, contraste de texto ≥ 4.5:1 y objetivos táctiles de 44 px o más.

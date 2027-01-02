@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.f90dd957.css",
-    "main.js": "./static/js/main.f7fac8bc.js",
+    "main.js": "./static/js/main.c2c42faa.js",
     "static/js/67.53c4ebe1.chunk.js": "./static/js/67.53c4ebe1.chunk.js",
     "static/media/blossom.png": "./static/media/blossom.1024c6f43cad7639ba52.png",
     "static/media/hoja-3-decisiones.jpg": "./static/media/hoja-3-decisiones.a5c7d8730efac27a4bec.jpg",
@@ -28,11 +28,11 @@
     "static/media/wood.jpg": "./static/media/wood.bc8cf3739b12adde86da.jpg",
     "index.html": "./index.html",
     "main.f90dd957.css.map": "./static/css/main.f90dd957.css.map",
-    "main.f7fac8bc.js.map": "./static/js/main.f7fac8bc.js.map",
+    "main.c2c42faa.js.map": "./static/js/main.c2c42faa.js.map",
     "67.53c4ebe1.chunk.js.map": "./static/js/67.53c4ebe1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f90dd957.css",
-    "static/js/main.f7fac8bc.js"
+    "static/js/main.c2c42faa.js"
   ]
 }
