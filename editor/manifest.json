@@ -1,7 +1,7 @@
 {
   "short_name": "RynEditor",
-  "name": "RynEditor - Editor de Novelas Visuales",
-  "description": "Editor profesional de novelas visuales compatible con Ren'Py",
+  "name": "RynEditor — Editor de novelas visuales",
+  "description": "Editor de novelas visuales compatible con Ren'Py 8.0+. Exportá un proyecto Ren'Py válido o jugá el juego en el navegador con RynPlayer.",
   "icons": [
     {
       "src": "favicon.ico",

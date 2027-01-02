@@ -634,6 +634,106 @@ code {
 .el-pink .el-dot { background: var(--pink); }
 .el-amber .el-dot { background: var(--ember); }
 
+/* ---------- Caminos ---------- */
+
+.caminos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px clamp(32px, 4vw, 48px);
+}
+
+.camino {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+}
+
+.camino-kicker {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+}
+
+.camino h3 {
+    margin-top: 10px;
+    font-size: clamp(1.3rem, 1.2rem + 0.5vw, 1.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+    text-wrap: balance;
+}
+
+.camino-body {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    max-width: 48ch;
+}
+
+.camino-shot {
+    margin-top: 20px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-md);
+    background: #000;
+    overflow: hidden;
+}
+
+.camino-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.camino-list {
+    margin-top: 20px;
+}
+
+.camino-list li {
+    padding: 11px 0;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.camino-list li:last-child {
+    border-bottom: 1px solid var(--line);
+}
+
+.camino-foot {
+    margin-top: auto;
+    padding-top: 16px;
+    font-family: var(--mono);
+}
+
+.camino-foot code {
+    font-size: 0.8rem;
+}
+
+.caminos-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: clamp(28px, 4vw, 44px);
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--faint);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.caminos-note > span:last-child {
+    max-width: 82ch;
+}
+
+.caminos-note .confetti-mark {
+    padding-top: 7px;
+}
+
 /* ---------- Galería ---------- */
 
 .gallery-grid {
@@ -1088,9 +1188,35 @@ code {
     }
 }
 
+@media (max-width: 820px) {
+    .caminos-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .camino-foot {
+        margin-top: 0;
+    }
+}
+
 @media (max-width: 640px) {
     body {
         font-size: 16px;
+    }
+
+    .hero-meta {
+        align-items: flex-start;
+    }
+
+    .hero-meta .confetti {
+        margin-top: 0.55em;
+    }
+
+    .hero-meta-sep {
+        display: none;
+    }
+
+    .hero-meta-tail {
+        display: block;
     }
 
     .hero-visual {

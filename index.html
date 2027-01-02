@@ -3,13 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RynEditor — Editor visual de novelas visuales para Ren'Py</title>
-    <meta name="description" content="RynEditor es un editor visual para Ren'Py: armá diálogos, escenas y decisiones en pantalla y exportá un proyecto completo listo para abrir en Ren'Py. App web instalable y Android.">
+    <title>RynEditor — Editor de novelas visuales compatible con Ren'Py</title>
+    <meta name="description" content="Editor visual de novelas visuales compatible con Ren'Py. Armá tu historia, jugá en el navegador con RynPlayer y exportá un proyecto Ren'Py válido.">
     <meta name="theme-color" content="#0b0a09">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="RynEditor — Editor visual para Ren'Py">
-    <meta property="og:description" content="Armá tu novela visual en pantalla. RynEditor escribe el script y exporta el proyecto completo para Ren'Py.">
+    <meta property="og:title" content="RynEditor — Editor de novelas visuales compatible con Ren'Py">
+    <meta property="og:description" content="Creá tu novela visual en pantalla. Jugá el juego en el navegador con RynPlayer o exportá un proyecto Ren'Py válido.">
     <meta property="og:image" content="assets/capturas/editor-script.webp">
+    <meta property="og:image:alt" content="El editor de RynEditor con un proyecto de ejemplo y el script.rpy que exporta.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RynEditor — Editor de novelas visuales compatible con Ren'Py">
+    <meta name="twitter:description" content="Creá tu novela visual en pantalla. Jugá el juego en el navegador con RynPlayer o exportá un proyecto Ren'Py válido.">
     <link rel="icon" href="assets/favicon.ico" sizes="any">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -31,10 +35,11 @@
 
             <nav id="site-nav" class="site-nav" aria-label="Principal">
                 <a href="#que-hace">Qué hace</a>
+                <a href="#caminos">Dos caminos</a>
                 <a href="#elementos">Elementos</a>
                 <a href="#capturas">Capturas</a>
                 <a href="#descarga">Descarga</a>
-                <a href="editor/?v=1.2.6-20270101T055812-1cba7b5">Abrir editor</a>
+                <a href="editor/?v=1.4.1-20270102T061043-4626830">Abrir editor</a>
                 <a class="nav-discord" href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">
                     Discord
                     <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 16l-2 3M16 16l2 3M7 7c3-1.5 7-1.5 10 0 2 3 2.5 6.5 2 10-1.5 1-3 1.8-4.5 2l-1-2.5M9 16.5l-1 2.5c-1.5-.2-3-1-4.5-2-.5-3.5 0-7 2-10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -51,16 +56,16 @@
                     <div class="hero-copy">
                         <p class="hero-meta">
                             <span class="confetti" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                            RynEditor 1.2.6 · Editor visual para Ren'Py
+                            <span class="hero-meta-text">RynEditor 1.4.1 · Compatible con Ren'Py<span class="hero-meta-sep"> · </span><span class="hero-meta-tail">RynPlayer incluido</span></span>
                         </p>
-                        <h1 id="hero-title">Armá tu novela visual en pantalla. RynEditor escribe el script.</h1>
+                        <h1 id="hero-title">Armá tu novela visual. Jugala en el navegador. Exportala a Ren'Py.</h1>
                     </div>
 
                     <div class="hero-side">
-                        <p class="hero-lede">Componés escenas, diálogos y decisiones con 15 tipos de elemento, y exportás un proyecto completo listo para abrir en Ren'Py. Si preferís, bajás solo el <code>script.rpy</code>.</p>
+                        <p class="hero-lede">Editor visual de novelas visuales compatible con Ren'Py 8.0+. Armá escenas, diálogos y decisiones y elegí la salida: un juego listo para jugar en el navegador con RynPlayer o un proyecto Ren'Py válido.</p>
 
                         <div class="actions">
-                            <a class="btn btn-primary" href="editor/?v=1.2.6-20270101T055812-1cba7b5">
+                            <a class="btn btn-primary" href="editor/?v=1.4.1-20270102T061043-4626830">
                                 Abrir el editor en el navegador
                                 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m0 0l-5-5m5 5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                             </a>
@@ -72,9 +77,10 @@
                         </div>
 
                         <ul class="hero-facts">
-                            <li>App web instalable (PWA)</li>
-                            <li>También para Android</li>
+                            <li>Compatible con Ren'Py 8.0+</li>
+                            <li>RynPlayer juega en el navegador</li>
                             <li>Proyectos en <code>.ryn</code></li>
+                            <li>PWA y Android</li>
                         </ul>
                     </div>
                 </div>
@@ -110,8 +116,8 @@
         <section id="que-hace" class="section" aria-labelledby="que-hace-title">
             <div class="wrap split">
                 <div class="section-head">
-                    <h2 id="que-hace-title">De la pantalla a Ren'Py, sin escribir la sintaxis a mano.</h2>
-                    <p>RynEditor no reemplaza a Ren'Py: lo usa como destino. Vos decidís la historia y el editor se ocupa del código, las definiciones y la estructura del proyecto.</p>
+                    <h2 id="que-hace-title">De la pantalla al juego, sin escribir la sintaxis a mano.</h2>
+                    <p>Vos decidís la historia y el editor escribe el código. RynEditor es compatible con Ren'Py: exporta un proyecto válido, y además trae RynPlayer, su propio ejecutor, que juega el mismo proyecto en el navegador sin Ren'Py.</p>
                 </div>
 
                 <div class="feature-groups">
@@ -157,16 +163,20 @@
                         <h3 class="group-title">Al exportar</h3>
                         <ul class="feature-list">
                             <li>
-                                <h4>Script listo para usar</h4>
-                                <p>Descargás un <code>script.rpy</code> generado por RynEditor, con definiciones de personajes, variables y flags.</p>
+                                <h4>Juego jugable (RynPlayer)</h4>
+                                <p>Exportás un ZIP con el runtime, tus assets y las fuentes. Se juega en el navegador o como PWA, sin Ren'Py y sin instalar nada.</p>
                             </li>
                             <li>
-                                <h4>Proyecto completo</h4>
-                                <p>Exportás <code>script.rpy</code>, <code>definitions.rpy</code>, <code>gui.rpy</code>, imágenes, audio y videos con la estructura que pide Ren'Py.</p>
+                                <h4>Proyecto Ren'Py válido</h4>
+                                <p>Exportás <code>script.rpy</code>, <code>definitions.rpy</code>, <code>options.rpy</code>, <code>gui.rpy</code>, <code>screens.rpy</code>, imágenes, audio y videos con la estructura que pide Ren'Py 8.0+.</p>
+                            </li>
+                            <li>
+                                <h4>Script suelto</h4>
+                                <p>Descargás solo <code>script.rpy</code>, con definiciones de personajes, variables y flags.</p>
                             </li>
                             <li>
                                 <h4>Formato propio <code>.ryn</code></h4>
-                                <p>Guardás el proyecto con su respaldo para volver a abrirlo cuando quieras.</p>
+                                <p>Guardás el proyecto con su respaldo para reabrirlo cuando quieras. El mismo <code>.ryn</code> alimenta las dos salidas.</p>
                             </li>
                         </ul>
                     </div>
@@ -174,11 +184,54 @@
             </div>
         </section>
 
+        <section id="caminos" class="section" aria-labelledby="caminos-title">
+            <div class="wrap">
+                <div class="section-head wide">
+                    <h2 id="caminos-title">Dos caminos, un mismo proyecto</h2>
+                    <p>El mismo <code>.ryn</code> se exporta de dos maneras. Elegí dónde querés que se juegue tu novela visual.</p>
+                </div>
+
+                <div class="caminos-grid">
+                    <article class="camino">
+                        <p class="camino-kicker">Camino 1 · Navegador o PWA</p>
+                        <h3>Jugá con RynPlayer</h3>
+                        <p class="camino-body">RynEditor arma un paquete offline que corre en el navegador, en teléfono o PC. Trae menú y opciones propios, guardado en el navegador y fuentes empaquetadas. No necesita Ren'Py ni instalación.</p>
+                        <figure class="camino-shot">
+                            <img src="assets/capturas/rynplayer-titulo.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Pantalla de título de RynPlayer con el juego de ejemplo El faro de la bahía.">
+                        </figure>
+                        <ul class="camino-list">
+                            <li>Runtime liviano y sin dependencias (~41 KB comprimido)</li>
+                            <li>ZIP offline con manifest, service worker y fuentes incluidas</li>
+                            <li>Se publica como sitio estático por HTTPS</li>
+                        </ul>
+                        <p class="camino-foot"><code>En el editor: Exportar juego (RynPlayer)</code></p>
+                    </article>
+
+                    <article class="camino">
+                        <p class="camino-kicker">Camino 2 · Ren'Py</p>
+                        <h3>Exportá un proyecto Ren'Py válido</h3>
+                        <p class="camino-body">RynEditor genera un proyecto Ren'Py 8.0+ completo: <code>script.rpy</code>, <code>definitions.rpy</code>, <code>options.rpy</code>, <code>gui.rpy</code>, <code>screens.rpy</code> e imágenes, audio y videos. Lo abrís, lo editás o lo publicás con Ren'Py.</p>
+                        <ul class="camino-list">
+                            <li>Compatible con Ren'Py 8.0+</li>
+                            <li>Los <code>.rpy</code> se siguen editando con cualquier editor de texto</li>
+                            <li>También podés bajar solo <code>script.rpy</code></li>
+                        </ul>
+                        <p class="camino-foot"><code>En el editor: Exportar para Ren'Py</code></p>
+                    </article>
+                </div>
+
+                <p class="caminos-note">
+                    <span class="confetti-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    <span>RynPlayer ejecuta el subconjunto que RynEditor genera. Si el proyecto usa Python libre, ATL o videosprites, el editor marca la compatibilidad como parcial: esas partes se juegan solo en Ren'Py y el proyecto Ren'Py se exporta igual.</span>
+                </p>
+            </div>
+        </section>
+
         <section id="elementos" class="section" aria-labelledby="elementos-title">
             <div class="wrap">
                 <div class="section-head wide">
-                    <h2 id="elementos-title">15 tipos de elemento</h2>
-                    <p>Cada elemento del editor se traduce a Ren'Py válido. Estos son todos los que trae RynEditor 1.2.6.</p>
+                    <h2 id="elementos-title">34 tipos de elemento</h2>
+                    <p>Cada elemento del editor se traduce a Ren'Py válido y se compila para RynPlayer. Estos son algunos de los 34 tipos que trae RynEditor 1.4.1.</p>
                 </div>
 
                 <ul class="element-grid">
@@ -205,7 +258,7 @@
             <div class="wrap">
                 <div class="section-head wide">
                     <h2 id="capturas-title">Capturas reales</h2>
-                    <p>RynEditor 1.2.6 con un proyecto de ejemplo cargado. Tocá una captura para verla en grande.</p>
+                    <p>Capturas de la app real con un proyecto de ejemplo cargado. Tocá una captura para verla en grande.</p>
                 </div>
 
                 <ul class="gallery-grid">
@@ -261,6 +314,13 @@
                             <p>Todavía no están disponibles en la app.</p>
                         </div>
                     </li>
+                    <li>
+                        <span class="confetti-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                        <div>
+                            <h3>RynPlayer para escritorio</h3>
+                            <p>Todavía no está disponible: hoy juega en el navegador y como PWA.</p>
+                        </div>
+                    </li>
                 </ul>
                 <p class="dev-note">No hay fechas prometidas. Si querés enterarte cuando salgan, pasate por Discord.</p>
             </div>
@@ -269,11 +329,11 @@
         <section id="descarga" class="section download" aria-labelledby="descarga-title">
             <div class="wrap download-grid">
                 <div>
-                    <h2 id="descarga-title">Usá RynEditor 1.2.6 ahora, o descargalo</h2>
+                    <h2 id="descarga-title">Usá RynEditor 1.4.1 ahora, o descargalo</h2>
                     <p>El editor funciona directo en el navegador, sin instalar nada, y es una app web instalable (PWA). También está empaquetado para Android y publicado en itch.io.</p>
 
                     <div class="actions">
-                        <a class="btn btn-primary btn-lg" href="editor/?v=1.2.6-20270101T055812-1cba7b5">
+                        <a class="btn btn-primary btn-lg" href="editor/?v=1.4.1-20270102T061043-4626830">
                             Abrir el editor en el navegador
                             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m0 0l-5-5m5 5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </a>
@@ -281,7 +341,7 @@
                         <a class="btn btn-ghost" href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">Pedir ayuda en Discord</a>
                     </div>
 
-                    <p class="download-fine">Los proyectos se guardan en <code>.ryn</code> y se exportan como proyecto Ren'Py completo: <code>script.rpy</code>, <code>definitions.rpy</code>, <code>gui.rpy</code>, imágenes, audio y videos.</p>
+                    <p class="download-fine">Los proyectos se guardan en <code>.ryn</code>. De ahí salen dos exportaciones: un juego jugable en el navegador con RynPlayer (ZIP offline) o un proyecto Ren'Py completo: <code>script.rpy</code>, <code>definitions.rpy</code>, <code>options.rpy</code>, <code>gui.rpy</code>, <code>screens.rpy</code>, imágenes, audio y videos.</p>
                 </div>
 
                 <figure class="host">
@@ -299,16 +359,17 @@
                     <img src="assets/logo-mark.webp" width="40" height="40" alt="">
                     <span>RynEditor</span>
                 </a>
-                <p>Editor visual de novelas visuales para Ren'Py.</p>
+                <p>Editor visual de novelas visuales compatible con Ren'Py.</p>
             </div>
             <nav class="footer-nav" aria-label="Enlaces del pie">
-                <a href="editor/?v=1.2.6-20270101T055812-1cba7b5">Abrir editor</a>
+                <a href="editor/?v=1.4.1-20270102T061043-4626830">Abrir editor</a>
                 <a href="https://bitterstudio.itch.io/ryneditor" target="_blank" rel="noopener noreferrer">itch.io</a>
                 <a href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">Discord</a>
                 <a href="#que-hace">Qué hace</a>
+                <a href="#caminos">Dos caminos</a>
                 <a href="#capturas">Capturas</a>
             </nav>
-            <p class="footer-meta">RynEditor 1.2.6 · Capturas de la app real.</p>
+            <p class="footer-meta">RynEditor 1.4.1 · Capturas de la app real.</p>
         </div>
     </footer>
 
