@@ -10,7 +10,7 @@
     <meta property="og:title" content="RynEditor — Editor de novelas visuales compatible con Ren'Py">
     <meta property="og:description" content="Creá tu novela visual en pantalla. Jugá el juego en el navegador con RynPlayer o exportá un proyecto Ren'Py válido.">
     <meta property="og:image" content="assets/capturas/editor-script.webp">
-    <meta property="og:image:alt" content="El editor de RynEditor con un proyecto de ejemplo y el script.rpy que exporta.">
+    <meta property="og:image:alt" content="El editor de script de RynEditor con El faro de la bahía: narración, sprites y diálogos.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="RynEditor — Editor de novelas visuales compatible con Ren'Py">
     <meta name="twitter:description" content="Creá tu novela visual en pantalla. Jugá el juego en el navegador con RynPlayer o exportá un proyecto Ren'Py válido.">
@@ -39,7 +39,7 @@
                 <a href="#elementos">Elementos</a>
                 <a href="#capturas">Capturas</a>
                 <a href="#descarga">Descarga</a>
-                <a href="editor/?v=1.4.1-20270102T061043-4626830">Abrir editor</a>
+                <a href="editor/?v=1.4.2-20270102T074138-10176ed">Abrir editor</a>
                 <a class="nav-discord" href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">
                     Discord
                     <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 16l-2 3M16 16l2 3M7 7c3-1.5 7-1.5 10 0 2 3 2.5 6.5 2 10-1.5 1-3 1.8-4.5 2l-1-2.5M9 16.5l-1 2.5c-1.5-.2-3-1-4.5-2-.5-3.5 0-7 2-10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -56,7 +56,7 @@
                     <div class="hero-copy">
                         <p class="hero-meta">
                             <span class="confetti" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                            <span class="hero-meta-text">RynEditor 1.4.1 · Compatible con Ren'Py<span class="hero-meta-sep"> · </span><span class="hero-meta-tail">RynPlayer incluido</span></span>
+                            <span class="hero-meta-text">RynEditor 1.4.2 · Compatible con Ren'Py<span class="hero-meta-sep"> · </span><span class="hero-meta-tail">RynPlayer incluido</span></span>
                         </p>
                         <h1 id="hero-title">Armá tu novela visual. Jugala en el navegador. Exportala a Ren'Py.</h1>
                     </div>
@@ -65,7 +65,7 @@
                         <p class="hero-lede">Editor visual de novelas visuales compatible con Ren'Py 8.0+. Armá escenas, diálogos y decisiones y elegí la salida: un juego listo para jugar en el navegador con RynPlayer o un proyecto Ren'Py válido.</p>
 
                         <div class="actions">
-                            <a class="btn btn-primary" href="editor/?v=1.4.1-20270102T061043-4626830">
+                            <a class="btn btn-primary" href="editor/?v=1.4.2-20270102T074138-10176ed">
                                 Abrir el editor en el navegador
                                 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m0 0l-5-5m5 5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                             </a>
@@ -87,7 +87,7 @@
 
                 <div class="hero-visual">
                     <figure class="shot">
-                        <img src="assets/capturas/editor-script.webp" width="1680" height="945" alt="Editor de script de RynEditor: la lista de elementos de un proyecto de ejemplo, con etiqueta, escena, narración, sprite y diálogo." fetchpriority="high" decoding="async">
+                        <img src="assets/capturas/editor-script.webp" width="1680" height="945" alt="Editor de script de RynEditor con El faro de la bahía: la lista de elementos con narración, sprites y diálogos." fetchpriority="high" decoding="async">
                         <figcaption>El editor de script, con un proyecto de ejemplo cargado.</figcaption>
                     </figure>
 
@@ -96,18 +96,20 @@
                             <span class="slip-file">script.rpy</span>
                             <span class="slip-tag">exportado por RynEditor</span>
                         </figcaption>
-                        <pre><code><span class="tok-c"># Generado por RynEditor</span>
-<span class="tok-k">define</span> elena = <span class="tok-k">Character</span>(<span class="tok-s">"Elena"</span>, color=<span class="tok-s">"#ff6b35"</span>)
+                        <pre><code><span class="tok-c"># Generado por RynEditor - Gracias por confiar en nosotros</span>
+<span class="tok-k">define</span> marina = <span class="tok-k">Character</span>(<span class="tok-s">"Marina"</span>, color=<span class="tok-s">"#ffb45e"</span>, who_color=<span class="tok-s">"#ffb45e"</span>, image=<span class="tok-s">"marina"</span>)
+<span class="tok-k">define</span> nestor = <span class="tok-k">Character</span>(<span class="tok-s">"Néstor"</span>, color=<span class="tok-s">"#7fd1c8"</span>, who_color=<span class="tok-s">"#7fd1c8"</span>)
 <span class="tok-k">default</span> confianza = <span class="tok-n">0</span>
+<span class="tok-k">default</span> vio_faro = <span class="tok-k">False</span>
 
-<span class="tok-k">label</span> inicio:
-    <span class="tok-k">scene</span> expression <span class="tok-s">"bg estacion_noche"</span> <span class="tok-k">with</span> Fade(<span class="tok-n">0.8</span>)
-    <span class="tok-s">'La lluvia golpea el techo de la estación. El último tren ya pasó.'</span>
-    <span class="tok-k">show</span> elena neutral <span class="tok-k">at</span> center
-    elena <span class="tok-s">"¿Siempre llegás antes que el último tren?"</span>
+<span class="tok-k">label</span> start:
+    <span class="tok-k">scene</span> expression <span class="tok-s">"faro_atardecer"</span> <span class="tok-k">with</span> Dissolve(<span class="tok-n">0.6</span>)
+    <span class="tok-s">'El sol cae sobre la bahía de [mc_name]. El faro lleva apagado tres noches.'</span>
+    <span class="tok-k">show</span> marina base <span class="tok-k">at</span> left
+    marina <span class="tok-s">"Llegaste justo a tiempo. El faro tiene que encenderse antes de la marea alta."</span>
     <span class="tok-k">menu</span>:
-        <span class="tok-s">"Decirle la verdad"</span>:
-            <span class="tok-k">jump</span> ruta_verdad</code></pre>
+        <span class="tok-s">"Confiar en Marina y encender el faro."</span>:
+            <span class="tok-k">jump</span> fin_bueno</code></pre>
                     </figure>
                 </div>
             </div>
@@ -231,7 +233,7 @@
             <div class="wrap">
                 <div class="section-head wide">
                     <h2 id="elementos-title">34 tipos de elemento</h2>
-                    <p>Cada elemento del editor se traduce a Ren'Py válido y se compila para RynPlayer. Estos son algunos de los 34 tipos que trae RynEditor 1.4.1.</p>
+                    <p>Cada elemento del editor se traduce a Ren'Py válido y se compila para RynPlayer. Estos son algunos de los 34 tipos que trae RynEditor 1.4.2.</p>
                 </div>
 
                 <ul class="element-grid">
@@ -258,37 +260,37 @@
             <div class="wrap">
                 <div class="section-head wide">
                     <h2 id="capturas-title">Capturas reales</h2>
-                    <p>Capturas de la app real con un proyecto de ejemplo cargado. Tocá una captura para verla en grande.</p>
+                    <p>Capturas de RynEditor 1.4.2 con un proyecto de ejemplo cargado. Tocá una captura para verla en grande.</p>
                 </div>
 
                 <ul class="gallery-grid">
                     <li class="gal-item gal-wide">
-                        <button class="gal-btn" type="button" data-full="assets/capturas/linea-de-tiempo.webp" data-title="Línea de tiempo" data-desc="La secuencia completa de la historia, con filtros por tipo de elemento." aria-label="Ampliar captura: Línea de tiempo">
-                            <img src="assets/capturas/linea-de-tiempo.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Vista de línea de tiempo de RynEditor con 17 elementos ordenados y filtros por tipo.">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/linea-de-tiempo.webp" data-title="Línea de tiempo" data-desc="El faro de la bahía en la línea de tiempo: 33 elementos ordenados, con filtros por tipo." aria-label="Ampliar captura: Línea de tiempo">
+                            <img src="assets/capturas/linea-de-tiempo.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Vista de línea de tiempo de RynEditor con los 33 elementos de El faro de la bahía y filtros por tipo.">
                         </button>
                         <p class="gal-cap"><strong>Línea de tiempo</strong><span>La secuencia completa, con filtros por tipo de elemento.</span></p>
                     </li>
                     <li class="gal-item">
-                        <button class="gal-btn" type="button" data-full="assets/capturas/bienvenida.webp" data-title="Bienvenida" data-desc="La pantalla de bienvenida de RynEditor, con Ryn-chan." aria-label="Ampliar captura: Bienvenida">
-                            <img src="assets/capturas/bienvenida.webp" width="720" height="735" loading="lazy" decoding="async" alt="Pantalla de bienvenida de RynEditor con la mascota Ryn-chan sobre un fondo naranja.">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/bienvenida.webp" data-title="Bienvenida" data-desc="La bienvenida de RynEditor: el libro abierto con Ryn-chan y el acceso a los proyectos." aria-label="Ampliar captura: Bienvenida">
+                            <img src="assets/capturas/bienvenida.webp" width="948" height="678" loading="lazy" decoding="async" alt="Bienvenida de RynEditor: un libro abierto con la ilustración de Ryn-chan, el texto de presentación y los botones para crear o continuar un proyecto.">
                         </button>
-                        <p class="gal-cap"><strong>Bienvenida</strong><span>La primera pantalla, con Ryn-chan.</span></p>
+                        <p class="gal-cap"><strong>Bienvenida</strong><span>El libro abierto, con Ryn-chan.</span></p>
                     </li>
                     <li class="gal-item">
-                        <button class="gal-btn" type="button" data-full="assets/capturas/personajes.webp" data-title="Personajes" data-desc="Panel de personajes: Elena, Mateo y Lucía, con sus sprites y color de diálogo." aria-label="Ampliar captura: Personajes">
-                            <img src="assets/capturas/personajes.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Panel lateral de personajes de RynEditor con las fichas de Elena, Mateo y Lucía y sus sprites.">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/personajes.webp" data-title="Personajes" data-desc="Panel de personajes: Marina y Néstor, con sus sprites y color de diálogo." aria-label="Ampliar captura: Personajes">
+                            <img src="assets/capturas/personajes.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Panel lateral de personajes de RynEditor con las fichas de Marina y Néstor y sus sprites.">
                         </button>
                         <p class="gal-cap"><strong>Personajes</strong><span>Sprites, color de diálogo y configuración del protagonista.</span></p>
                     </li>
                     <li class="gal-item">
-                        <button class="gal-btn" type="button" data-full="assets/capturas/vista-previa.webp" data-title="Vista previa" data-desc="La vista previa del elemento actual, abierta junto al editor." aria-label="Ampliar captura: Vista previa">
-                            <img src="assets/capturas/vista-previa.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Vista previa de RynEditor abierta a la derecha del editor, mostrando el texto de un elemento de narración.">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/vista-previa.webp" data-title="Vista previa" data-desc="La vista previa del diálogo seleccionado, abierta junto al editor." aria-label="Ampliar captura: Vista previa">
+                            <img src="assets/capturas/vista-previa.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Vista previa de RynEditor abierta a la derecha del editor, con Marina sobre el fondo del faro y su diálogo.">
                         </button>
                         <p class="gal-cap"><strong>Vista previa</strong><span>El elemento actual, revisado dentro del editor.</span></p>
                     </li>
                     <li class="gal-item">
-                        <button class="gal-btn" type="button" data-full="assets/capturas/variables-y-flags.webp" data-title="Variables y flags" data-desc="El panel de variables y flags del proyecto." aria-label="Ampliar captura: Variables y flags">
-                            <img src="assets/capturas/variables-y-flags.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Panel de variables y flags de RynEditor con la variable confianza del proyecto de ejemplo.">
+                        <button class="gal-btn" type="button" data-full="assets/capturas/variables-y-flags.webp" data-title="Variables y flags" data-desc="El panel de variables y flags de El faro de la bahía, con la variable confianza." aria-label="Ampliar captura: Variables y flags">
+                            <img src="assets/capturas/variables-y-flags.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Panel de variables y flags de RynEditor con la variable confianza de El faro de la bahía.">
                         </button>
                         <p class="gal-cap"><strong>Variables y flags</strong><span>El estado del juego, en un panel.</span></p>
                     </li>
@@ -329,11 +331,11 @@
         <section id="descarga" class="section download" aria-labelledby="descarga-title">
             <div class="wrap download-grid">
                 <div>
-                    <h2 id="descarga-title">Usá RynEditor 1.4.1 ahora, o descargalo</h2>
+                    <h2 id="descarga-title">Usá RynEditor 1.4.2 ahora, o descargalo</h2>
                     <p>El editor funciona directo en el navegador, sin instalar nada, y es una app web instalable (PWA). También está empaquetado para Android y publicado en itch.io.</p>
 
                     <div class="actions">
-                        <a class="btn btn-primary btn-lg" href="editor/?v=1.4.1-20270102T061043-4626830">
+                        <a class="btn btn-primary btn-lg" href="editor/?v=1.4.2-20270102T074138-10176ed">
                             Abrir el editor en el navegador
                             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m0 0l-5-5m5 5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </a>
@@ -362,14 +364,14 @@
                 <p>Editor visual de novelas visuales compatible con Ren'Py.</p>
             </div>
             <nav class="footer-nav" aria-label="Enlaces del pie">
-                <a href="editor/?v=1.4.1-20270102T061043-4626830">Abrir editor</a>
+                <a href="editor/?v=1.4.2-20270102T074138-10176ed">Abrir editor</a>
                 <a href="https://bitterstudio.itch.io/ryneditor" target="_blank" rel="noopener noreferrer">itch.io</a>
                 <a href="https://discord.gg/en3BEv2H" target="_blank" rel="noopener noreferrer">Discord</a>
                 <a href="#que-hace">Qué hace</a>
                 <a href="#caminos">Dos caminos</a>
                 <a href="#capturas">Capturas</a>
             </nav>
-            <p class="footer-meta">RynEditor 1.4.1 · Capturas de la app real.</p>
+            <p class="footer-meta">RynEditor 1.4.2 · Capturas de la app real.</p>
         </div>
     </footer>
 
