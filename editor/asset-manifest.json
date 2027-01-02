@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "./static/css/main.f90dd957.css",
-    "main.js": "./static/js/main.c2c42faa.js",
-    "static/js/67.53c4ebe1.chunk.js": "./static/js/67.53c4ebe1.chunk.js",
+    "main.css": "./static/css/main.6ae729d3.css",
+    "main.js": "./static/js/main.318c4df1.js",
+    "static/js/67.a8e819ce.chunk.js": "./static/js/67.a8e819ce.chunk.js",
     "static/media/blossom.png": "./static/media/blossom.1024c6f43cad7639ba52.png",
     "static/media/hoja-3-decisiones.jpg": "./static/media/hoja-3-decisiones.a5c7d8730efac27a4bec.jpg",
     "static/media/05-dos-salidas.jpg": "./static/media/05-dos-salidas.79ca15d69e8553ccb752.jpg",
@@ -27,12 +27,12 @@
     "static/media/paper.jpg": "./static/media/paper.8c48b3482e18240c7be3.jpg",
     "static/media/wood.jpg": "./static/media/wood.bc8cf3739b12adde86da.jpg",
     "index.html": "./index.html",
-    "main.f90dd957.css.map": "./static/css/main.f90dd957.css.map",
-    "main.c2c42faa.js.map": "./static/js/main.c2c42faa.js.map",
-    "67.53c4ebe1.chunk.js.map": "./static/js/67.53c4ebe1.chunk.js.map"
+    "main.6ae729d3.css.map": "./static/css/main.6ae729d3.css.map",
+    "main.318c4df1.js.map": "./static/js/main.318c4df1.js.map",
+    "67.a8e819ce.chunk.js.map": "./static/js/67.a8e819ce.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f90dd957.css",
-    "static/js/main.c2c42faa.js"
+    "static/css/main.6ae729d3.css",
+    "static/js/main.318c4df1.js"
   ]
 }
