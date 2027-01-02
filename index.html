@@ -94,7 +94,7 @@
                     <figure class="script-slip">
                         <figcaption>
                             <span class="slip-file">script.rpy</span>
-                            <span class="slip-tag">exportado por RynEditor</span>
+                            <span class="slip-tag">fragmento exportado por RynEditor</span>
                         </figcaption>
                         <pre><code><span class="tok-c"># Generado por RynEditor - Gracias por confiar en nosotros</span>
 <span class="tok-k">define</span> marina = <span class="tok-k">Character</span>(<span class="tok-s">"Marina"</span>, color=<span class="tok-s">"#ffb45e"</span>, who_color=<span class="tok-s">"#ffb45e"</span>, image=<span class="tok-s">"marina"</span>)
@@ -103,7 +103,7 @@
 <span class="tok-k">default</span> vio_faro = <span class="tok-k">False</span>
 
 <span class="tok-k">label</span> start:
-    <span class="tok-k">scene</span> expression <span class="tok-s">"faro_atardecer"</span> <span class="tok-k">with</span> Dissolve(<span class="tok-n">0.6</span>)
+    <span class="tok-k">scene</span> bg_faro_atardecer <span class="tok-k">with</span> Dissolve(<span class="tok-n">0.6</span>)
     <span class="tok-s">'El sol cae sobre la bahía de [mc_name]. El faro lleva apagado tres noches.'</span>
     <span class="tok-k">show</span> marina base <span class="tok-k">at</span> left
     marina <span class="tok-s">"Llegaste justo a tiempo. El faro tiene que encenderse antes de la marea alta."</span>
@@ -280,7 +280,7 @@
                         <button class="gal-btn" type="button" data-full="assets/capturas/personajes.webp" data-title="Personajes" data-desc="Panel de personajes: Marina y Néstor, con sus sprites y color de diálogo." aria-label="Ampliar captura: Personajes">
                             <img src="assets/capturas/personajes.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Panel lateral de personajes de RynEditor con las fichas de Marina y Néstor y sus sprites.">
                         </button>
-                        <p class="gal-cap"><strong>Personajes</strong><span>Sprites, color de diálogo y configuración del protagonista.</span></p>
+                        <p class="gal-cap"><strong>Personajes</strong><span>Fichas de personajes con sprites y color de diálogo.</span></p>
                     </li>
                     <li class="gal-item">
                         <button class="gal-btn" type="button" data-full="assets/capturas/vista-previa.webp" data-title="Vista previa" data-desc="La vista previa del diálogo seleccionado, abierta junto al editor." aria-label="Ampliar captura: Vista previa">
